@@ -1,0 +1,72 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #080d24, #142447, #090d20);
+    color: #e6eaff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+}
+
+/* Main title */
+h1 {
+    text-align: center;
+    color: #7dd3fc;
+    font-size: 48px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 0 15px #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* Section titles */
+h2 {
+    color: #facc15;
+    border-bottom: 2px solid #475569;
+    padding-bottom: 10px;
+    margin-top: 45px;
+    font-size: 28px;
+}
+
+/* Planet names */
+h3 {
+    color: #93c5fd;
+    font-size: 23px;
+    margin-top: 30px;
+    margin-bottom: 8px;
+}
+
+/* Planet descriptions */
+p {
+    background: rgba(255, 255, 255, 0.07);
+    padding: 12px 18px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 6px;
+    margin: 10px 0;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+p:hover {
+    background: rgba(56, 189, 248, 0.15);
+    transform: translateX(6px);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
